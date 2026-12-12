@@ -1,0 +1,26 @@
+# ============================================================
+# Hybrid RAG for Codebase Comprehension — unified dependencies
+# All three pipelines (Semantic, Graph, Hybrid) + Web Frontend
+# ============================================================
+
+# AST parsing
+tree-sitter>=0.25.0
+tree-sitter-python>=0.25.0
+tree-sitter-javascript>=0.23.0
+
+# Graph pipeline
+networkx>=3.2
+
+# LLM + embeddings
+openai>=1.30.0
+
+# Vector store
+chromadb>=0.5.0
+
+# Config & utilities
+python-dotenv>=1.0.0
+rich>=13.7.0
+
+# Web frontend
+fastapi>=0.111.0
+uvicorn[standard]>=0.29.0

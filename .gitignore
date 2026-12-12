@@ -1,0 +1,19 @@
+# ── Python ─────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+.venv/
+
+# ── Secrets / environment ─────────────────────────────
+.env
+.env.local
+
+# ── Generated data (regenerable) ──────────────────────
+chroma_data/
+repos/
+results/
+
+# ── OS / editor ───────────────────────────────────────
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
