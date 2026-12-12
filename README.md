@@ -1,5 +1,5 @@
 
-# Hybrid RAG for Codebase Comprehension
+# GraphWeave - Hybrid RAG for Codebase Comprehension
 
 Ask natural-language questions about any GitHub repository and get answers grounded in its **real code and architecture**.
 
